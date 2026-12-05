@@ -14,21 +14,17 @@
 
 ## Evidence
 
-\<p align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/section/stats?username=jubellef&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171396422%3Fv%3D4](https://www.gitskins.com/api/section/stats?username=jubellef\&theme=neon\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171396422%3Fv%3D4)" alt="JubelleF GitHub statistics" width="100%" />
-\</p>
+\<p align="center">   \<img src="[https://www.gitskins.com/api/section/stats?username=jubellef&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171396422%3Fv%3D4](https://www.gitskins.com/api/section/stats?username=jubellef\&theme=neon\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171396422%3Fv%3D4)" alt="JubelleF GitHub statistics" width="100%" /> \</p>
 
-\<p align="center">
-&#x20; \<code>GitHub contributions\</code> · \<code>Android Development\</code> · \<code>Kotlin\</code>
-\</p>
+\<p align="center">   \<code>GitHub contributions\</code> · \<code>Android Development\</code> · \<code>Kotlin\</code> \</p>
 
 ## Methods and tools
 
-### Primary language
+**Primary language**
 
 - **Kotlin** — Native Android application development
 
-### Development technologies
+**Development technologies**
 
 - **Jetpack Compose** — Modern Android UI
 - **Material 3** — UI components and design system
@@ -103,11 +99,8 @@ An offline-first Android food recognition application designed to identify suppo
 ### Other projects
 
 - [**exercise_solutions**](https://github.com/JubelleF/exercise_solutions) — Featured public work
-
 - [**wastecollection**](https://github.com/JubelleF/wastecollection) — Third-year project
-
 - [**OnTheJob**](https://github.com/JubelleF/OnTheJob) — Online Tracking Performance and Evaluation
-
 - [**View all repositories**](https://github.com/JubelleF?tab=repositories) — Explore more experiments
 
 ## Compare notes
